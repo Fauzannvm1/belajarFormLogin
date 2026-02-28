@@ -46,6 +46,16 @@
                                 <label for="email"><i class="zmdi zmdi-email"></i></label>
                                 <input type="email" name="email" id="email" placeholder="Alamat Email"/>
                             </div>
+                            <div class="form-group select-group">
+                                <label for="role"><i class="zmdi zmdi-account material-icons-name"></i></label>
+                                <select name="role" id="role" required>
+                                    <option value="" disabled selected>Select your role</option>
+                                    <option value="admin">Admin</option>
+                                    <option value="teacher">Teacher</option>
+                                    <option value="student">Student</option>
+                                    <option value="parent">Parent</option>
+                                </select>
+                            </div>
                             <div class="form-group" style="display: flex; align-items: center; position: relative;">
                                 <label for="password"><i class="zmdi zmdi-lock"></i></label>
                                 <input type="password" name="password" id="password" placeholder="Password" style="flex: 1; padding-right: 30px;" />

@@ -32,6 +32,7 @@ class AuthController extends Controller
             'username' => 'required|string|max:15',
             'email' => 'required|string|email|max:225|unique:users',
             'password' => 'required|string|min:6|confirmed',
+            'role' => 'required|in:admin,teacher,student,parent',
         ]);
 
         if ($validator->fails()){
@@ -43,6 +44,7 @@ class AuthController extends Controller
             'username' => $request->username,
             'email' => $request->email,
             'password' => Hash::make($request->password),
+            'role' => $request->role,
         ]);
 
         Auth::login($user);
